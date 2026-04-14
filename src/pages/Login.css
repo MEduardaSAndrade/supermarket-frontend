@@ -1,0 +1,87 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Poppins', sans-serif; }
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eae3db;
+}
+
+.login-card {
+  background: #fcfef9;
+  border-radius: 16px;
+  padding: 48px 40px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 32px rgba(136,138,117,0.15);
+  text-align: center;
+  border-top: 5px solid #ddb1a6;
+}
+
+.login-logo {
+  width: 320px;
+  height: auto;
+  margin-bottom: 8px;
+  filter: brightness(0) saturate(100%) invert(72%) sepia(18%) saturate(400%) hue-rotate(330deg) brightness(95%);
+}
+
+.login-card h1 { display: none; }
+
+.login-subtitle {
+  color: #888a75;
+  font-size: 0.88rem;
+  margin-bottom: 32px;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.login-form { display: flex; flex-direction: column; gap: 16px; text-align: left; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-group label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #888a75;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-group input {
+  padding: 11px 14px;
+  border: 1.5px solid #eae3db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: 'Poppins', sans-serif;
+  outline: none;
+  background: #fcfef9;
+  transition: border-color 0.2s;
+  color: #555;
+}
+.form-group input:focus { border-color: #ddb1a6; }
+
+.login-erro {
+  background: #fff0f0;
+  color: #c0392b;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  border: 1px solid #f5c6cb;
+}
+
+.btn-login {
+  background: #ddb1a6;
+  color: #fff;
+  border: none;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.2s;
+  margin-top: 4px;
+}
+.btn-login:hover { background: #c9968a; }
+.btn-login:disabled { opacity: 0.6; cursor: not-allowed; }
